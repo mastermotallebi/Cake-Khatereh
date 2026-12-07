@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bgKunafaChoc" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCF6EE" />
+      <stop offset="100%" stop-color="#EEDEC9" />
+    </linearGradient>
+    <linearGradient id="copperPan" x1="120" y1="290" x2="480" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C9643B" />
+      <stop offset="50%" stop-color="#A84623" />
+      <stop offset="100%" stop-color="#762C14" />
+    </linearGradient>
+    <linearGradient id="kunafaCrust" x1="150" y1="215" x2="450" y2="355" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAA943" />
+      <stop offset="100%" stop-color="#BE751E" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bgKunafaChoc)" />
+  <ellipse cx="300" cy="442" rx="195" ry="34" fill="#762C14" fill-opacity="0.18" />
+  <path d="M120 315H480L452 406C446 426 382 442 300 442C218 442 154 426 148 406L120 315Z" fill="url(#copperPan)" />
+  <ellipse cx="300" cy="312" rx="184" ry="58" fill="#D57247" stroke="#8C391B" stroke-width="4" />
+  <ellipse cx="300" cy="304" rx="162" ry="48" fill="url(#kunafaCrust)" />
+  <path d="M170 296C200 280 232 306 266 286C296 270 330 302 365 282C390 270 415 288 432 298" stroke="#F6C86E" stroke-width="5" stroke-linecap="round" />
+  <path d="M185 316C215 300 250 324 286 306C318 292 348 318 386 300C404 292 418 302 426 310" stroke="#A65E15" stroke-width="4" stroke-linecap="round" />
+  <path d="M210 294C236 278 265 278 292 296C316 312 346 276 384 294" stroke="#4B281B" stroke-width="14" stroke-linecap="round" />
+  <path d="M242 284C268 272 308 276 336 290" stroke="#623626" stroke-width="8" stroke-linecap="round" />
+  <circle cx="272" cy="276" r="7" fill="#63923C" />
+  <circle cx="290" cy="272" r="8" fill="#4E782B" />
+  <circle cx="312" cy="276" r="7" fill="#63923C" />
+  <circle cx="328" cy="284" r="6" fill="#63923C" />
+  <circle cx="298" cy="286" r="5" fill="#D96B84" />
+</svg>

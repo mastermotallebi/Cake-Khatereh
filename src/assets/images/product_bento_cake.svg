@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bgBento" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF8F0" />
+      <stop offset="100%" stop-color="#F2E5D5" />
+    </linearGradient>
+    <linearGradient id="boxGrad" x1="140" y1="290" x2="460" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="100%" stop-color="#EFE3D3" />
+    </linearGradient>
+    <linearGradient id="cakeCream" x1="200" y1="185" x2="400" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF6EB" />
+      <stop offset="55%" stop-color="#F7DFCA" />
+      <stop offset="100%" stop-color="#E7C2A6" />
+    </linearGradient>
+    <linearGradient id="ribbonGold" x1="150" y1="370" x2="450" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D49B35" />
+      <stop offset="100%" stop-color="#B3472A" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bgBento)" />
+  <ellipse cx="300" cy="472" rx="170" ry="26" fill="#B89B82" fill-opacity="0.22" />
+  <rect x="135" y="330" width="330" height="128" rx="22" fill="url(#boxGrad)" stroke="#D9C6B0" stroke-width="4" />
+  <path d="M135 352H465" stroke="#E4D3BE" stroke-width="3" />
+  <rect x="160" y="310" width="280" height="24" rx="10" fill="#F9F1E6" stroke="#DECBB4" stroke-width="3" />
+  <path d="M195 245C195 215 242 198 300 198C358 198 405 215 405 245V326C405 344 358 358 300 358C242 358 195 344 195 326V245Z" fill="url(#cakeCream)" stroke="#D8B394" stroke-width="3" />
+  <ellipse cx="300" cy="240" rx="105" ry="34" fill="#FFF8F0" stroke="#DFC1A6" stroke-width="3" />
+  <path d="M214 236C228 220 250 220 264 236C278 220 300 220 314 236C328 220 350 220 364 236C374 226 385 228 392 238" stroke="#E07D94" stroke-width="6" stroke-linecap="round" />
+  <circle cx="255" cy="236" r="10" fill="#D96B84" />
+  <circle cx="300" cy="228" r="12" fill="#B3472A" />
+  <circle cx="345" cy="236" r="10" fill="#D96B84" />
+  <path d="M282 222C274 211 260 212 256 220C266 225 275 225 282 222Z" fill="#23899B" />
+  <path d="M318 222C326 211 340 212 344 220C334 225 325 225 318 222Z" fill="#23899B" />
+  <path d="M236 278C252 290 272 290 288 278" stroke="#B3472A" stroke-width="4" stroke-linecap="round" />
+  <path d="M312 278C328 290 348 290 364 278" stroke="#B3472A" stroke-width="4" stroke-linecap="round" />
+  <rect x="278" y="330" width="44" height="128" fill="url(#ribbonGold)" fill-opacity="0.88" />
+  <path d="M278 392C250 374 236 392 256 410C266 418 278 408 278 392Z" fill="#B3472A" />
+  <path d="M322 392C350 374 364 392 344 410C334 418 322 408 322 392Z" fill="#B3472A" />
+  <circle cx="300" cy="396" r="11" fill="#D49B35" />
+</svg>

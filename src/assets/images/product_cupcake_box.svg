@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bgCupcake" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCF7F0" />
+      <stop offset="100%" stop-color="#F2E2D0" />
+    </linearGradient>
+    <linearGradient id="cupBase" x1="180" y1="300" x2="260" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D79E42" />
+      <stop offset="100%" stop-color="#B07221" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bgCupcake)" />
+  <ellipse cx="300" cy="458" rx="190" ry="28" fill="#8C6E58" fill-opacity="0.18" />
+  <rect x="128" y="340" width="344" height="106" rx="22" fill="#FFFDF9" stroke="#DBC7B2" stroke-width="4" />
+  <g>
+    <path d="M168 308H246L236 376H178L168 308Z" fill="url(#cupBase)" />
+    <path d="M162 304C162 282 184 266 207 266C230 266 252 282 252 304C252 313 242 318 207 318C172 318 162 313 162 304Z" fill="#F4C5CF" />
+    <path d="M174 284C180 264 195 250 207 250C219 250 234 264 240 284Z" fill="#E89AAE" />
+    <circle cx="207" cy="244" r="9" fill="#B3472A" />
+  </g>
+  <g>
+    <path d="M261 292H339L329 366H271L261 292Z" fill="url(#cupBase)" />
+    <path d="M255 288C255 266 277 248 300 248C323 248 345 266 345 288C345 298 335 303 300 303C265 303 255 298 255 288Z" fill="#FFF6EA" stroke="#E7D3BA" stroke-width="2" />
+    <path d="M267 268C273 246 288 232 300 232C312 232 327 246 333 268Z" fill="#F6E3CA" />
+    <circle cx="300" cy="226" r="10" fill="#1F8396" />
+  </g>
+  <g>
+    <path d="M354 308H432L422 376H364L354 308Z" fill="url(#cupBase)" />
+    <path d="M348 304C348 282 370 266 393 266C416 266 438 282 438 304C438 313 428 318 393 318C358 318 348 313 348 304Z" fill="#5A3325" />
+    <path d="M360 284C366 264 381 250 393 250C405 250 420 264 426 284Z" fill="#70402F" />
+    <circle cx="393" cy="244" r="9" fill="#D49B35" />
+  </g>
+</svg>

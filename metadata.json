@@ -1,0 +1,8 @@
+{
+  "name": "کیک خاطره",
+  "description": "پیش‌نمایش فروشگاه اینترنتی کیک خاطره— تهیه و فروش انواع کیک‌های مدرن و سفارشی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

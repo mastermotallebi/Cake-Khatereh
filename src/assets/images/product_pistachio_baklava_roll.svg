@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bgBakRoll" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF9F2" />
+      <stop offset="100%" stop-color="#F1E3CE" />
+    </linearGradient>
+    <linearGradient id="pastryRoll" x1="130" y1="220" x2="470" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6AC4E" />
+      <stop offset="50%" stop-color="#C98324" />
+      <stop offset="100%" stop-color="#9E5E14" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="48" fill="url(#bgBakRoll)" />
+  <ellipse cx="300" cy="455" rx="205" ry="42" fill="#E8D8C3" />
+  <ellipse cx="300" cy="442" rx="196" ry="36" fill="#FFFDF8" stroke="#D5C1A8" stroke-width="4" />
+  <g>
+    <rect x="148" y="252" width="142" height="64" rx="26" transform="rotate(-8 148 252)" fill="url(#pastryRoll)" stroke="#8F5412" stroke-width="3" />
+    <ellipse cx="152" cy="284" rx="16" ry="30" transform="rotate(-8 152 284)" fill="#F3D699" stroke="#8F5412" stroke-width="2.5" />
+    <circle cx="152" cy="284" r="10" fill="#63923C" />
+    <rect x="294" y="238" width="150" height="66" rx="26" transform="rotate(6 294 238)" fill="url(#pastryRoll)" stroke="#8F5412" stroke-width="3" />
+    <ellipse cx="440" cy="286" rx="16" ry="30" transform="rotate(6 440 286)" fill="#F3D699" stroke="#8F5412" stroke-width="2.5" />
+    <circle cx="440" cy="286" r="10" fill="#63923C" />
+    <rect x="165" y="328" width="145" height="68" rx="26" transform="rotate(4 165 328)" fill="url(#pastryRoll)" stroke="#8F5412" stroke-width="3" />
+    <ellipse cx="169" cy="362" rx="16" ry="31" transform="rotate(4 169 362)" fill="#F3D699" stroke="#8F5412" stroke-width="2.5" />
+    <circle cx="169" cy="362" r="10" fill="#5D8B37" />
+    <rect x="285" y="325" width="152" height="68" rx="26" transform="rotate(-5 285 325)" fill="url(#pastryRoll)" stroke="#8F5412" stroke-width="3" />
+    <ellipse cx="433" cy="346" rx="16" ry="31" transform="rotate(-5 433 346)" fill="#F3D699" stroke="#8F5412" stroke-width="2.5" />
+    <circle cx="433" cy="346" r="10" fill="#63923C" />
+  </g>
+  <circle cx="240" cy="252" r="8" fill="#67963F" />
+  <circle cx="255" cy="248" r="6" fill="#4E782B" />
+  <circle cx="356" cy="246" r="8" fill="#67963F" />
+  <circle cx="370" cy="251" r="6" fill="#4E782B" />
+  <circle cx="298" cy="322" r="9" fill="#67963F" />
+  <circle cx="315" cy="318" r="6" fill="#4E782B" />
+  <circle cx="288" cy="246" r="5" fill="#B3472A" />
+  <circle cx="330" cy="324" r="5" fill="#B3472A" />
+</svg>
